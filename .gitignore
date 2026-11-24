@@ -1,0 +1,16 @@
+# 运行时产物
+logs/*.log
+logs/poc.txt
+
+# 实验过程中写入的 webshell / 临时文件
+shell.php
+*.poc.php
+
+# 小皮面板建站时自动生成的空文件
+/.htaccess
+/nginx.htaccess
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
