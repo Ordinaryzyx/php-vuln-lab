@@ -1,16 +1,22 @@
-# 运行时产物
+# 运行时产物（日志里含 payload 与本机路径，不进仓库）
 logs/*.log
 logs/poc.txt
+php_errorlog
 
-# 实验过程中写入的 webshell / 临时文件
+# 上传的实验文件，保留目录占位
+uploads/*
+!uploads/.gitkeep
+
+# 实验过程中写入的 webshell
 shell.php
-*.poc.php
+*.phtml
 
-# 小皮面板建站时自动生成的空文件
-/.htaccess
-/nginx.htaccess
-
-# 编辑器
+# 小皮面板 / IDE 自动生成
+.htaccess
+nginx.htaccess
 .idea/
 .vscode/
-*.swp
+
+# 系统垃圾
+Thumbs.db
+.DS_Store

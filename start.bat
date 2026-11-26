@@ -9,7 +9,8 @@ if not exist "%PHP%" set "PHP=php"
 cd /d "%~dp0"
 
 echo ============================================
-echo   PHP 漏洞靶场（命令执行 / 代码执行）
+echo   PHP Web 漏洞靶场
+echo   命令执行 / 代码执行 / 文件上传 / 文件包含
 echo   地址: http://127.0.0.1:8099
 echo   仅限本地学习，请勿暴露到公网
 echo   按 Ctrl+C 停止
